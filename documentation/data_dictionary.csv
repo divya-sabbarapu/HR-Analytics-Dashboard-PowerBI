@@ -1,0 +1,38 @@
+Column,Data Type,Unique Values,Example Value
+EmpID,object,1464,VK2970
+Age,int64,41,19
+AgeGroup,object,5,18-25
+Attrition,object,2,Yes
+BusinessTravel,object,4,Travel_Rarely
+DailyRate,int64,884,230
+Department,object,7,Administration
+DistanceFromHome(KM),int64,29,3
+Education,int64,5,3
+EducationField,object,6,Life Sciences
+EmployeeCount,int64,1,1
+EmployeeNumber,int64,1464,405
+EnvironmentSatisfaction,int64,4,3
+Gender,object,2,Male
+JobInvolvement,int64,4,3
+JobLevel,int64,5,1
+JobRole,object,9,Laboratory Technician
+JobSatisfaction,int64,4,3
+MaritalStatus,object,2,Single
+MonthlyIncome,int64,1468,16795
+SalarySlab,object,4,0-3 LPA
+HourlyRate,float64,1462,104.97
+NumCompaniesWorked,int64,10,1
+Over18,object,1,Y
+OverTime,object,2,No
+SalaryHike %,int64,15,13
+PerformanceRating,int64,2,3
+RelationshipSatisfaction,int64,4,3
+StandardWorkingHours,int64,1,80
+StockOptionLevel,int64,4,0
+TotalExperience(Years),int64,40,0
+TrainingsLastYear,int64,7,2
+WorkLifeBalance,int64,4,3
+YearsatCompany,int64,37,0
+YearsinCurrentRole,int64,19,0
+YearsSincePromotion,int64,16,0
+YearsWithCurrManager,float64,18,0.0
